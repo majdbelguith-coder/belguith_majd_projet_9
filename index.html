@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de mémoire </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Jeux de mémoire </h1>
+    </header>
+    <div class="page">
+        <aside class="panneau-gauche">
+            <label for="niveau">Niveau</label>
+            <select id="niveau">
+                <option value="4">Facile (8)</option>
+                <option value="6">Moyen (12)</option>
+                <option value="8">Difficile (16)</option>
+            </select>
+            <button id="btn-commencer">Commencer</button>
+        </aside>
+        <section class="zone-jeu">
+            <div class="infos">
+                <p>Temps : <span id="temps">0</span>s</p>
+                <p>Coups : <span id="coups">0</span></p>
+            </div>
+            <div id="plateau" class="plateau"></div>
+            <p id="message"></p>
+        </section>
+        <aside class="espace-droit"></aside>
+    </div>
+    <footer>
+        <p>Jeux de mémoire - prjet programmation web</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
